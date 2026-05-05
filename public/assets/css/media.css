@@ -1,0 +1,381 @@
+@media screen and (min-width: 1400px) {
+    .credential_form_wrapper {
+        max-width: 720px;
+    }
+
+    .credential_content_outer {
+        width: calc(100% - 720px);
+    }
+}
+
+@media screen and (min-width: 1600px) {
+    .credential_form_wrapper {
+        max-width: 920px;
+    }
+
+    .credential_content_outer {
+        width: calc(100% - 920px);
+    }
+}
+
+
+
+@media screen and (max-width: 1399px) {
+    .credential_form_wrapper {
+        max-width: 50%;
+    }
+
+    .credential_content_outer {
+        width: calc(100% - 50%);
+    }
+
+    .sheron_ka_illaka {
+        height: 436px;
+    }
+
+    .sher_ki_gufa {
+        width: 200px;
+        height: 200px;
+    }
+
+    .gufa_1 {
+        top: 45px;
+        left: 83px;
+    }
+
+    .gufa_2 {
+        right: 56px;
+    }
+}
+
+@media screen and (max-width:1200px) {
+
+    .credential_content_info h1,
+    .credential_form_card h2 {
+        font-size: 20px;
+    }
+
+    .back_btn {
+        top: 24px;
+        left: 24px;
+    }
+
+    .credential_single_wrapper {
+        padding-top: 80px;
+    }
+
+    .sheron_ka_illaka {
+        height: 236px;
+    }
+
+    .sher_ki_gufa {
+        width: 115px;
+        height: 115px;
+    }
+
+    .gufa_1 {
+        top: 45px;
+        left: 83px;
+    }
+
+    .gufa_2 {
+        right: 56px;
+    }
+}
+
+@media screen and (max-width: 1025px) {
+
+    .main-wrapper,
+    .main-wrapper.main-width {
+        margin-left: 90px;
+    }
+
+    .ai_bot_click {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .slider_collapsible_div {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:780px) {
+
+    .header_search,
+    ul.header-menu-list {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .credential_main_wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .credential_content_outer {
+        display: none;
+    }
+
+    .credential_form_wrapper {
+        max-width: 80%;
+    }
+
+    .outline_tab_card .nav-tabs {
+        gap: 20px 20px;
+    }
+
+    .custom_drop_menu {
+        width: 220px;
+        --bs-position: start !important;
+    }
+
+    .chat_page_wrapper .ai_welcome_action_blk .material_card {
+        max-width: calc(52.3333% - 14px) !important;
+    }
+
+
+}
+
+@media screen and (max-width:576px) {
+
+    .credential_form_wrapper {
+        max-width: 95%;
+    }
+
+    .credential_form_card {
+        padding: 32px 28px;
+        border-radius: 24px;
+    }
+
+    .container {
+        max-width: calc(100% - 14px);
+    }
+
+    .side-navbar.side-hide {
+        max-width: 60px;
+    }
+
+    .side-hide .side_menu_wrapper {
+        width: 60px;
+    }
+
+    .side-hide .use_by_sets {
+        margin: 40px 8px 0px;
+    }
+
+    .sidemenu_list {
+        padding: 30px 5px 30px 5px;
+    }
+
+    .main-wrapper,
+    .main-wrapper.main-width {
+        margin-left: 60px;
+    }
+
+    header .page-heading {
+        font-size: 14px;
+    }
+
+    /* button.opnBtn {
+        display: none !important;
+    } */
+    .streak_badge {
+        padding: 10px 12px;
+    }
+
+    span.streak_badge_icon {
+        width: 14px;
+        height: 16px;
+    }
+
+    span.streak_badge_context {
+        font-size: 11px;
+    }
+
+    .header-link-btn span {
+        display: none;
+    }
+
+    .common_stats {
+        gap: 20px 50px;
+    }
+
+    span.common_stats_value {
+        font-size: 20px;
+    }
+
+    .common_stats_item h2 {
+        font-size: 14px;
+    }
+
+    span.showing-value {
+        font-size: 12px;
+    }
+
+    .table_footer {
+        justify-content: center;
+    }
+
+    ul.pagination {
+        justify-content: center !important;
+    }
+
+    .table_page_action {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .common-card {
+        padding: 24px 16px;
+    }
+
+    .outline_wrapper {
+        padding: 28px 16px;
+    }
+
+    .profile_fields label {
+        width: 100%;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .profile_fields :is(.form-control, .form-select) {
+        width: 100%;
+    }
+
+    .common_main_bg_wrapper {
+        height: 150px;
+        padding: 16px 20px;
+    }
+
+    li.breadcrumb-item,
+    li.breadcrumb-item a {
+        font-size: 14px;
+    }
+
+    .common_main_heading_wrapper h1 {
+        font-size: 22px;
+    }
+
+    .profile_img {
+        width: 72px;
+        height: 72px;
+    }
+
+    .profile_img label {
+        width: 28px;
+        height: 28px;
+    }
+
+    .common-outer-card .common_sub_heading_wrapper h2 {
+        font-size: 20px;
+    }
+
+    .profile_info p {
+        font-size: 14px;
+    }
+
+    .bg_primary_outline_btn {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .common-table-wrapper .common_sub_heading_wrapper h2 {
+        font-size: 20px;
+    }
+
+    .common_content_blk {
+        padding: 12px 12px;
+    }
+
+    .outline_tab_card .nav-link {
+        font-size: 16px;
+    }
+
+    .amenities_item {
+        min-width: 90px;
+    }
+
+    .box_info_context p {
+        font-size: 16px;
+    }
+
+    .score_box {
+        width: 70px;
+        height: 70px;
+    }
+
+    .review_score_blk {
+        width: calc(100% - 86px);
+    }
+
+    .library_content_card h2,
+    .main-wrapper h2.fs-5 {
+        font-size: 16px !important;
+    }
+
+    .chat_page_wrapper .ai_welcome_action_blk .material_card {
+        max-width: 100% !important;
+    }
+
+    .chat_page_wrapper .ai_chat_action_blk {
+        padding: 18px;
+        border-radius: 24px;
+    }
+
+    .dots_element_btn,
+    .chat_page_wrapper .dots_element_btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    li.top_nav_item :is(a, button) {
+        font-size: 12px;
+    }
+
+    .ap_btn_blk {
+        justify-content: flex-start;
+    }
+
+    .play_pause_btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    .play_previous_btn,
+    .play_forward_btn {
+        width: 28px;
+        height: 28px;
+    }
+
+    .mat-pre-btn {
+        padding: 4px 10px;
+        font-size: 12px;
+        min-width: 60px;
+        width: 100%;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 1;
+        overflow: hidden;
+    }
+
+    .complete_session_btn {
+        padding: 8px 12px;
+        font-size: 12px !important;
+    }
+
+    .task_card_item .material_card {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .upld-inner-btn {
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+}

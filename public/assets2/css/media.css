@@ -1,0 +1,217 @@
+@media (max-width: 1400px) {
+    .notes_media_base {
+        max-width: 435px;
+        width: 100%;
+    }
+    .notes_content_blk {
+    width: calc(100% - 480px);
+}
+}
+@media (max-width:1200px) {
+    .hero_wrapper h1, .contact_section h1 {
+        font-size: 64px;
+    }
+    .sub_heading h2 {
+        font-size: 48px;
+    }
+    section.cta_section .sub_heading h2 {
+        line-height: 50px;
+    }
+}
+@media (max-width:991px) {
+    header .offcanvas.offcanvas-end {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(42deg, #ffffff80, #ffffff);
+        backdrop-filter: blur(8px);
+    }
+    header .header_actions {
+        gap: 20px;
+        justify-content: center;
+        flex-direction: column;
+    }
+    header .navbar-nav {
+        margin-bottom: 30px !important;
+        text-align: center;
+    }
+    header .offcanvas.offcanvas-end .btn-close {
+        position: absolute;
+        content: "";
+        top: 20px;
+        left: 20px;
+        width: 26px;
+        height: 26px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff6f0;
+        border-radius: 12px;
+        border: 1px solid var(--primary);
+        font-size: 12px;
+        padding: 2px;
+        box-shadow: none;
+    }
+
+    .container, .container-sm {
+        max-width: 100%;
+    }
+    section.ns_hard_section .sub_heading :is(h2, p) {
+        margin: 0 auto;
+        text-align: center;
+    }
+    .notes_wrapper {
+        gap: 20px;
+    }
+    .notes_content_blk {
+        width: 100%;
+    }
+    .notes_content_blk h3 + p {
+        line-height: 20px;
+    }
+    .notes_content_blk ul {
+        gap: 10px;
+    }
+    .notes_content_text h4 {
+        margin-bottom: 0px;
+        line-height: 26px;
+    }
+    .notes_content_text p {
+        display: none;
+    }
+    .swiper-container .swiper-pagination {
+        width: 45px;
+        left: -3px;
+    }
+    .swiper-container .swiper-pagination-bullet {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+    .cta_section .sub_heading {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cta_section .sub_heading :is(h2, p) {
+        text-align: center;
+    }
+    .cta_img {
+        text-align: center;
+    }
+    .contact_info_wrapper {
+        padding: 20px;
+    }
+    .contact_info_wrapper .notes_content_text p {
+        display: block;
+    }
+    .contact_info_wrapper .notes_media_base {
+        max-width: 100%;
+    }
+}
+@media (max-width: 768px) {
+    .container, .container-sm {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .folder-icon {
+        width: 60px;
+        height: 60px;
+    }
+    .hero_wrapper h1, .contact_section h1 {
+        font-size: 44px;
+    }
+    .sub_heading h2 {
+        font-size: 38px;
+    }
+    .f5_bg_btn span {
+        display: none;
+    }
+    section.ns_hard_section {
+        margin: 60px 0px;
+    }
+    section.ns_hard_section .sub_heading {
+        text-align: center;
+    }
+    .ns_info_icon {
+        width: 60px;
+        height: 60px;
+    }
+    .ns_info_detail {
+        margin-top: 60px;
+    }
+    section.trusted_by_section {
+        margin: 60px 0px;
+    }
+    section.student_section {
+        padding: 60px 0px;
+    }
+    .student_wrapper::before, .student_wrapper::after {
+        width: 90px;
+    }
+    section.plan_section {
+        margin: 60px 0px;
+    }
+    .plans_wrapper {
+        margin: 40px 0px 35px;
+    }
+    .plan_card {
+        padding: 35px 28px;
+    }
+    .plan_amount_blk h4 {
+        font-size: 38px;
+    }
+    .plan_amount_blk span {
+        font-size: 20px;
+    }
+    .popular_badge {
+        padding: 8px 35px;
+        font-size: 14px;
+    }
+    .faqs_section {
+        padding: 60px 0px;
+    }
+    section.cta_section {
+        margin-top: 60px;
+    }
+    section.cta_section .sub_heading h2 {
+        line-height: 42px;
+    }
+    footer {
+        padding: 60px 0px 30px;
+    }
+    .footer_logo_blk {
+        width: 100%;
+    }
+    span.footer-heading {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+    ul.footer-link li:not(:last-child) {
+        margin-bottom: 15px;
+    }
+    ul.footer-link li a {
+        font-size: 15px;
+    }
+    .footer-copyright-blk {
+        justify-content: center;
+    }
+    .footer-copyright-blk p {
+        font-size: 15px;
+    }
+    .footer-copyright-blk ul li:not(:last-child) {
+        margin-right: 16px;
+    }  
+    section.contact_section {
+        padding: 50px 0px 60px;
+    } 
+    .quick_help_blk {
+        padding: 20px;
+    } 
+    .quick_links {
+        padding: 18px 16px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,129 @@
+/* Add to your global CSS file (e.g., assets/css/stylesheet.css) */
+
+/* Markdown styling */
+.markdown-content {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-clr);
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.markdown-content h1 {
+    font-size: 1.8rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--heading-clr);
+}
+
+.markdown-content h2 {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--heading-clr);
+}
+
+.markdown-content h3 {
+    font-size: 1.3rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.6rem;
+    color: var(--heading-clr);
+}
+
+.markdown-content h4 {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--heading-clr);
+}
+
+.markdown-content p {
+    margin-bottom: 1rem;
+    color: var(--text-clr);
+}
+
+.markdown-content ul,
+.markdown-content ol {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    color: var(--text-clr);
+}
+
+.markdown-content li {
+    margin-bottom: 0.25rem;
+}
+
+.markdown-content strong {
+    font-weight: 600;
+    color: var(--heading-clr);
+}
+
+.markdown-content hr {
+    margin: 1.5rem 0;
+    border-color: var(--border-clr);
+    opacity: 0.3;
+}
+
+.markdown-content blockquote {
+    border-left: 4px solid var(--primary-clr);
+    padding-left: 1rem;
+    margin-left: 0;
+    color: var(--text-clr);
+    font-style: italic;
+}
+
+.markdown-content code {
+    background-color: var(--primary-lgt-bg);
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: var(--primary-clr);
+}
+
+.markdown-content pre {
+    background-color: var(--primary-lgt-bg);
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+}
+
+.markdown-content pre code {
+    background-color: transparent;
+    padding: 0;
+    color: var(--heading-clr);
+}
+
+.progress-range {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.progress-range:hover {
+    opacity: 0.3;
+}
+
+.progress-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--primary-clr);
+    cursor: pointer;
+}
+
+.progress-range::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--primary-clr);
+    cursor: pointer;
+    border: none;
+}
